@@ -4,7 +4,7 @@
 #2.Seleccionamos el idioma de Instalación y a continuación seguimos los siguiente pasos:
 #3.Se escribe contraseña de Windows, pero no pongo información, ni foto.
 #4.![foto](http://grabilla.com/05110-6b39a542-6d67-4f84-ac11-9a7409ca4834.png)
-#5.Aceptamos los Terminos y condiciones y seleccionamos en Siguente.
+#5. Aceptamos los Terminos y condiciones y seleccionamos en Siguente.
 #6.![foto](http://grabilla.com/05110-d49b0912-823c-4b2c-a23e-85e421d62528.png) 
     seleccionamos por defecto.
 #7.![foto](http://grabilla.com/05110-89e53240-0595-4a92-a3da-e344faac9c76.png)
@@ -16,10 +16,10 @@
     ![foto](http://grabilla.com/05110-832d2e31-7fa5-4ed4-a064-c8a7f6c0da85.png)
 #12.Seleccionamos conexión de área local:
 ![foto](http://grabilla.com/05110-0ce39a6e-8b53-4f27-834b-00c3f8d511a2.png)
-    y seleccionamos Propiedades.
+       y seleccionamos Propiedades.
 #13.![foto](http://grabilla.com/05110-e6ada9ad-8a56-48aa-911a-0afef3a2d0a8.png)
-    lo que está seleccionado la pinchamos dos veces.
-#14.A continuación se abre esto:
+       lo que está seleccionado la pinchamos dos veces.
+#14. A continuación se abre esto:
 ![foto](http://grabilla.com/05110-b5e31390-de34-48b2-8944-cf44961d8293.png)
 #15.![foto](http://grabilla.com/05110-ad44dd22-6891-4a99-94c1-fb17ef459c15.png)
 
