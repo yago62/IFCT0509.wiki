@@ -31,7 +31,7 @@
 #22.![foto](http://grabilla.com/05110-070bd404-afb2-46b2-a7ea-6bab5dcd14f8.png)
    Con la flechas de dirección y con el tabulador seleccionamos lo que nos indica la foto.
 #23.![foto](http://grabilla.com/05110-3a27f1ed-65f7-465c-9f37-cb48377661db.png),
-    Seleccionamos Quit de quitar,y dejamos que el proceso siga haciendo la instalaciones pertinentes.
+    Seleccionamos "Q" de quitar,y dejamos que el proceso siga haciendo la instalaciones pertinentes.
 #24.![foto](http://grabilla.com/05110-3e014fe4-9931-4072-aaa5-43c3816ebe51.png)
 #25.![foto](http://grabilla.com/05110-da72ae41-45dd-4b21-84ad-4578ae8e15ec.png)
     dejamos que termine el proceso de instalación.
