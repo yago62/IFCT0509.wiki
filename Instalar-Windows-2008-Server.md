@@ -9,7 +9,7 @@
     seleccionamos por defecto.
 #7.![foto](http://grabilla.com/05110-89e53240-0595-4a92-a3da-e344faac9c76.png)
 #8.![foto](http://grabilla.com/05110-d432a32c-d566-42e3-a601-cc4a815db843.png)
-   Dejamos trabajar al ordenador para que se instale todo lo que nos dice la foto anterior.
+   Dejamos trabajar al ordenador para que instale todo lo que nos dice la foto anterior.
 #9.Nos sale en pantalla que escribamos nuestra contraseña, tenemos que poner la primera letra en mayúscula y todas           las demás en minúscula y por lo menos un número, y volvemos a confirmar la contraseña.
 #10.![foto](http://grabilla.com/05110-9658fc10-a8a8-44c8-9871-1e0321e912a4.png)
 #11.Seleccionamos en Configurar funciones de Red:
