@@ -15,11 +15,12 @@
 #11.Seleccionamos en Configurar funciones de Red:
     ![foto](http://grabilla.com/05110-832d2e31-7fa5-4ed4-a064-c8a7f6c0da85.png)
 #12.Seleccionamos conexión de área local:
-![foto](http://grabilla.com/05110-0ce39a6e-8b53-4f27-834b-00c3f8d511a2.png)
-        y seleccionamos Propiedades.
+    ![foto](http://grabilla.com/05110-0ce39a6e-8b53-4f27-834b-00c3f8d511a2.png)
+            y seleccionamos Propiedades.
 #13.![foto](http://grabilla.com/05110-e6ada9ad-8a56-48aa-911a-0afef3a2d0a8.png)
-           lo que está seleccionado la pinchamos dos veces.
+           lo que está seleccionado pinchamos dos veces.
 #14. A continuación se abre esto:
-![foto](http://grabilla.com/05110-b5e31390-de34-48b2-8944-cf44961d8293.png)
+     ![foto](http://grabilla.com/05110-b5e31390-de34-48b2-8944-cf44961d8293.png)
 #15.![foto](http://grabilla.com/05110-ad44dd22-6891-4a99-94c1-fb17ef459c15.png)
+           Con éste paso se termina el proceso de instalación.
 
