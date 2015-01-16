@@ -1,7 +1,8 @@
 # INSTALAR SERVIDOR UBUNTU.
+
 #1. Abrimos el programa Oracle Virtual Box, en el Escritorio guardamos la carpeta de instalación.
 ![foto](http://grabilla.com/05110-dfe09652-4450-45a6-b79d-48021e03ae7f.png)  
-#2. Aparece en pantalla Ubuntu, Instalar Ubuntu pinchamos, y nos aparacere el idioma de instalación, pinchamos en Español.
+#2. Aparece en pantalla Ubuntu, Instalar Ubuntu pinchamos, y nos aparrece el idioma de instalación, pinchamos en Español.
 ![Foto](http://grabilla.com/05110-90f32935-c2d7-40d3-877d-091df615e81d.html)
 #3.Configuración teclado, pinchamos que NO, aparece el idioma del teclado en Español.
 ![foto.](http://grabilla.com/05110-5c6fae2d-1a37-4a61-8d20-5f3c035e351e.png)
@@ -21,14 +22,17 @@
 #15.![foto](http://grabilla.com/05110-11188a78-25c3-4632-b7cc-4a7d92d7270d.png)
 #16.![foto](http://grabilla.com/05110-11e8b24e-e621-4b6b-a230-e1309709fd94.png)
 #17.![foto](http://grabilla.com/05110-5ec08bf2-fcc7-4775-bba4-e6024df70022.png)
-#18. Se inicia el proceso de instalación del sistema.
+#18.Se inicia el proceso de instalación del sistema.
 #19.![foto](http://grabilla.com/05110-fa1dadf2-10f4-42bb-a3db-ff8c3a750e5e.png)
-#20. Ahora dejar que se instale lo que te dice.
-#21. En la siguiente pantalla nos preguntar si queremos instalar actualizaciones del programa y le decimos:
-  "Sin actualizaciones automáticas".
-#22.![foto](http://grabilla.com/05110-070bd404-afb2-46b2-a7ea-6bab5dcd14f8.png) con la flechas de dirección y con el tabulador seleccionamos lo que nos indica la foto.
-#23.![foto](http://grabilla.com/05110-3a27f1ed-65f7-465c-9f37-cb48377661db.png), seleccionamos Quit de quitar,y dejamos para que el proceso siga haciendo la instalaciones pertinentes.
+#20.Ahora dejar que se instale por defecto.
+#21.En la siguiente pantalla nos preguntar si queremos instalar actualizaciones del programa y le decimos:
+    "Sin actualizaciones automáticas".
+#22.![foto](http://grabilla.com/05110-070bd404-afb2-46b2-a7ea-6bab5dcd14f8.png)
+   Con la flechas de dirección y con el tabulador seleccionamos lo que nos indica la foto.
+#23.![foto](http://grabilla.com/05110-3a27f1ed-65f7-465c-9f37-cb48377661db.png),
+    Seleccionamos Quit de quitar,y dejamos que el proceso siga haciendo la instalaciones pertinentes.
 #24.![foto](http://grabilla.com/05110-3e014fe4-9931-4072-aaa5-43c3816ebe51.png)
-#25.![foto](http://grabilla.com/05110-da72ae41-45dd-4b21-84ad-4578ae8e15ec.png) dejamos que termine el proceso de instalación.
-#26. Aquí dejo una imagen de que el programa ya está instalado.
+#25.![foto](http://grabilla.com/05110-da72ae41-45dd-4b21-84ad-4578ae8e15ec.png)
+    dejamos que termine el proceso de instalación.
+#26.Aquí dejo una imagen de que el programa ya está instalado, se pone el usuario y luego la contraseña.
 ![foto](http://grabilla.com/05110-e3c98ec3-c1c0-463e-a40f-8fc0cfd1bcda.png)
