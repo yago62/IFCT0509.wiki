@@ -12,7 +12,7 @@
    Dejamos trabajar al ordenador para que se instale todo lo que nos dice la foto anterior.
 #9.Nos sale en pantalla que escribamos nuestra contraseña, tenemos que poner la primera letra en mayúscula y todas           las demás en minúscula y por lo menos un número, y volvemos a confirmar la contraseña.
 #10.![foto](http://grabilla.com/05110-9658fc10-a8a8-44c8-9871-1e0321e912a4.png)
-#11.Seleccionamos en Conexiones de Red:
+#11.Seleccionamos en Configurar funciones de Red:
     ![foto](http://grabilla.com/05110-832d2e31-7fa5-4ed4-a064-c8a7f6c0da85.png)
 #12.Seleccionamos conexión de área local:
 ![foto](http://grabilla.com/05110-0ce39a6e-8b53-4f27-834b-00c3f8d511a2.png)
