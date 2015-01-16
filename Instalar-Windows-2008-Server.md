@@ -2,7 +2,7 @@
 
 #1.Creamos una carpeta en el escritorio donde vamos a tener el programa que vamos a instalar.
 #2.Seleccionamos el idioma de Instalación y a continuación seguimos los siguiente pasos:
-#3.
+#3.Se escribe contraseña de Windows, pero no pongo información, ni foto.
 #4.![foto](http://grabilla.com/05110-6b39a542-6d67-4f84-ac11-9a7409ca4834.png)
 #5.Aceptamos los Terminos y condiciones y seleccionamos en Siguente.
 #6.![foto](http://grabilla.com/05110-d49b0912-823c-4b2c-a23e-85e421d62528.png) 
