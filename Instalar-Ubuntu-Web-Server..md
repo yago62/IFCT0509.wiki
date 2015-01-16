@@ -8,12 +8,13 @@
 ![foto.](http://grabilla.com/05110-5c6fae2d-1a37-4a61-8d20-5f3c035e351e.png)
 #4.Configuración del teclado la pinchamos que en Español.
 #5.Comienza el proceso de Instalación.
-#6.Configuración de la red. ![foto](http://grabilla.com/05110-8c4fb08f-824d-4a52-b657-176efe27e24b.png), ponemos el nombre que queramos de usuario y damos a continuar.
+#6.Configuración de la red. ![foto](http://grabilla.com/05110-8c4fb08f-824d-4a52-b657-176efe27e24b.png)
+  Ponemos el nombre que queramos de usuario y damos a continuar.
 #7.Configuración de usuarios y contraseñas.
 ![foto](http://grabilla.com/05110-95d9c5b8-c889-4c98-97cb-1609bf22364c.png)
 #8.Configurar contraseñas y red. 
 ![foto](http://grabilla.com/05110-79344812-2a12-49c9-87b1-0b71bf491026.png)
-#9.Configuración de contraseñas, grabamos una contraseña para poder abrir el sistema, y vuelve a salir otra pantalla diciendo que reescribamos o confirmemos de nuevo la contraseña. 
+#9.Configuración de contraseñas, grabamos una contraseña para poder abrir el sistema, y vuelve a salir otra                    pantalla diciendo que reescribamos o confirmemos de nuevo la contraseña. 
 #10.![foto](http://grabilla.com/05110-e9c64176-7585-45eb-bfac-d5fb7e92f9f0.png)
 #11.![foto](http://grabilla.com/05110-ace658b2-9aea-42ae-a654-e2c2f6f9b2b2.png)
 #12.![foto](http://grabilla.com/05110-a49288b1-8842-4573-abde-f1eefe8dd3f8.png)
