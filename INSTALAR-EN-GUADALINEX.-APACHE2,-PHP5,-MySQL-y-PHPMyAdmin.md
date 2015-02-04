@@ -33,3 +33,7 @@ sudo service apache2 restart
 Para acceder en phpmyadmin escribimos en la barra de direcciones 
 
 http://localhost/phpmyadmin 
+Para comprobar que estoy dentro de MySQL en la maquina de Guadalinex:
+mysql -u root -p.
+
+http://grabilla.com/05204-efaa7e99-d402-4ae1-b5c7-6f3cbbdf8211.html
