@@ -1,0 +1,3 @@
+Para introducir información con fotografías el proceso es el siguiente:
+Con el Git Hub y el buscados de google ns dice los pasos a seguir, tengo que tener instalado el programa Grabilla;
+seleccionados lo que estamos viendo en pantalla, es decir como sí pincháramos para copiar algo, seleccionamos la pestaña bajo a la derecha que nos dice: Upload y copia la foto, se abre otra pantalla con la foto seleccionada hay una lupa que dice: Full-size image pinchamos y nos sale una IP que seleccionamos y copiamos para que luego en el Git Hub bajo de Prewiew hay un smbolo, seleccionamos y se abre y dice lo siguiente Insert Image URL pegamos la anterior dirección y damos a Alt Text y sale la foto y damos a Ok. quedando plasmado en Git Hub los que hemos hecho.
