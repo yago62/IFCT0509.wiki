@@ -84,3 +84,39 @@ Rendimiento:
 Al tener uno o más subsistemas con un rendimiento inferior al normal, se alteran las respuestas y el comportamiento de un servidor. Normalmente, esto significa que el servidor deja de responder o que disminuye su rendimiento por debajo de lo que se considera un comportamiento operativo aceptable. Esta disminución del rendimiento pone en peligro el acuerdo de nivel de servicio (SLA), lo que en último lugar significa que la propia organización puede tener problemas.
 Estos temas proporcionan a los administradores de Microsoft® Exchange Server 2003 información acerca de cómo aislar las degradaciones del rendimiento y cómo utilizar con este fin las herramientas y los productos existentes, como la herramienta de Rendimiento, Load Simulator, Exchange Stress and Performance 2003, Monitor de red y Filemon. La información de estos temas también se puede utilizar para garantizar que un servidor no se degrada con el tiempo debido a problemas de hardware o a un mal funcionamiento del mismo.
 Es importante tener en cuenta que no entra dentro del alcance de estos temas el garantizar el buen estado de un servidor, ni diagnosticar o solucionar los problemas experimentados por el usuario. Aunque los problemas de rendimiento del servidor suelen traducirse en una mala experiencia para el usuario (por ejemplo, con respuestas lentas del cliente), esto no siempre es cierto ni se cumple necesariamente. Antes de llegar a la conclusión de que una mala experiencia del usuario es el resultado de un servidor con un rendimiento deficiente, es importante correlacionar los problemas del usuario con las degradaciones observadas en el servidor.
+
+
+Configuración:
+Para la creación de la VM seguiremos el procedimiento de creación de máquina virtual detallado aquí con los siguientes datos:
+[Nombre del equipo] EX01.nuestro nombre.
+[IP address] 192.168.0.88
+[Subnet Mask] 255.255.255.0
+[Default Gateway] 192.168.0.72
+[Preferred DNS server] 192.168.0.86 
+
+Exchange 2010 es un gran consumidor de RAM asignarle 8GB sería un buen punto de partida y seguramente más que suficiente en la mayoría de escenarios pequeños y medianos.
+
+Empezamos con la configuración de nuestro Exchange 2010. Configuramos un nombre a nuestro servidor [EX01]  y lo unimos al dominio [nuestro nombre] hacemos clic en OK, nos pedirá credenciales de administrador del dominio y una vez aceptadas tendremos que reiniciar el equipo.
+
+Iniciamos la sesión como administrador del dominio, usuario: administrador y configuramos una ip fija.
+
+Interacción con bases de datos:
+
+Configurar un servidor que ejecuta Windows Server Essentials
+
+Debe haber configurado un servidor que ejecuta Windows Server Essentials. Este será el controlador de dominio para el servidor que ejecuta Exchange Server. Para obtener información acerca de cómo configurar Windows Server Essentials, vea Instalación de Windows Server 2012 Essentials.
+Preparar un segundo servidor donde se instalará Exchange Server
+
+Debe instalar Exchange Server en un segundo servidor que ejecute una versión del sistema operativo Windows Server que admita oficialmente Exchange Server 2010 o Exchange Server 2013. Después, debe unir el segundo servidor al dominio de Windows Server Essentials.
+Para obtener información acerca de cómo unir un segundo servidor al dominio de Windows Server Essentials, vea "Unir un segundo servidor a la red" en Conectarse a Windows Server Essentials.
+noteNota
+Microsoft no admite la instalación de Exchange Server en un servidor que ejecute Windows Server Essentials.
+
+
+
+Configurar su nombre de dominio de Internet:
+Para integrar un servidor local que ejecuta Exchange Server con Windows Server Essentials, debe haber registrado un nombre de dominio de Internet válido para su empresa (por ejemplo, contoso.com). También debe trabajar con su proveedor de nombres de dominio para crear los registros de recursos DNS que Exchange Server necesita.
+Por ejemplo, si el nombre de dominio de Internet de su compañía es contoso.com y quiere usar el nombre completo (FQDN) de mail.contoso.com para hacer referencia al servidor local que ejecuta Exchange Server, trabaje con su proveedor de nombres de dominio para crear los registros de recursos DNS de la siguiente tabla.
+
+
+
