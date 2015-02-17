@@ -17,6 +17,7 @@ Bcc (Cco)
 From (De)
 
 
+
 POP:
 El estándar POP es el protocolo utilizado para el almacenamiento y organización de los correos electrónicos.
 Se diseñó con la idea de permitir a los usuarios tener acceso a un servidor de correo, recibir los mensajes y almacenarlos en una carpeta local del ordenador propio y poder desconectarse de Internet para leer y escribir mensajes. 
@@ -55,7 +56,6 @@ No es posible acceder a los correos sin acceso a Internet
 En caso de hacer un uso intensivo del servicio de correo, es necesaria una gran cantidad de espacio de almacenamiento en el servidor.
 Las carpetas que se hayan creado con IMAP no podrán ser leídas usando POP (la única excepción es la carpeta de la Bandeja de entrada)
 
-
-
-
+Enlaces:
+( https://webmail.gandi.net )
 
