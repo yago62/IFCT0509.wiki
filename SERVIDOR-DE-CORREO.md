@@ -101,22 +101,10 @@ Empezamos con la configuración de nuestro Exchange 2010. Configuramos un nombre
 Iniciamos la sesión como administrador del dominio, usuario: administrador y configuramos una ip fija.
 
 Interacción con bases de datos:
+En algunas ocasiones, las organizaciones que utilizan MicrosoftExchange Server deben integrar información sobre correo electrónico, directorios y calendarios con Lotus Notes. Esta situación se puede dar cuando las empresas se fusionan durante una migración desde Lotus Notes a Exchange.
+Microsoft proporciona una herramienta para configurar la sincronización de directorios y la interacción de disponibilidad entre Lotus Notes y Exchange. Las herramientas y pautas relacionadas se encuentran disponibles en el sitio web de Recursos para moverse a la plataforma de Microsoft Collaboration.
+Puede configurar la sincronización de directorios entre Lotus Dominio Directory y el servicio de directorio Active Directory para que se realice de acuerdo a un programa o según se solicite. La información sobre directorios está sincronizada en un uno o ambos directorios. Los campos que se sincronizan se pueden configurar para lograr una personalización mayor.
+El enrutamiento de correo para los mensajes de correo electrónico y elementos de calendario (como los elementos de Tareas pendientes asignados y citas) se enrutan entre los servidores Lotus Domino 6.x y 7.x y los servidores Exchange 2007 mediante el enrutamiento de correo SMTP. SMTP proporciona escalabilidad sin herramientas adicionales que se deban instalar, supervisión, administración y resolución de problemas. Debido a que Lotos Dominio 5.x no es plenamente compatible con SMTP, la interoperabilidad entre Lotus Dominio 5.x y Exchange Server 2003 requiere una herramienta de conexión para correo, la cual se encuentra disponible en el sitio web de la plataforma de Microsoft Collaboration.
+Con las herramientas de Microsoft, los usuarios de Lotus Notes y de Microsoft Office Outlook pueden realizar búsquedas de disponibilidad entre sus calendarios. Los usuarios no necesitan llevar a cabo funciones o tareas especiales para mostrar la información de disponibilidad de otros usuarios, independientemente de la plataforma de correo del otro usuario.
 
-Configurar un servidor que ejecuta Windows Server Essentials
-
-Debe haber configurado un servidor que ejecuta Windows Server Essentials. Este será el controlador de dominio para el servidor que ejecuta Exchange Server. Para obtener información acerca de cómo configurar Windows Server Essentials, vea Instalación de Windows Server 2012 Essentials.
-Preparar un segundo servidor donde se instalará Exchange Server
-
-Debe instalar Exchange Server en un segundo servidor que ejecute una versión del sistema operativo Windows Server que admita oficialmente Exchange Server 2010 o Exchange Server 2013. Después, debe unir el segundo servidor al dominio de Windows Server Essentials.
-Para obtener información acerca de cómo unir un segundo servidor al dominio de Windows Server Essentials, vea "Unir un segundo servidor a la red" en Conectarse a Windows Server Essentials.
-noteNota
-Microsoft no admite la instalación de Exchange Server en un servidor que ejecute Windows Server Essentials.
-
-
-
-Configurar su nombre de dominio de Internet:
-Para integrar un servidor local que ejecuta Exchange Server con Windows Server Essentials, debe haber registrado un nombre de dominio de Internet válido para su empresa (por ejemplo, contoso.com). También debe trabajar con su proveedor de nombres de dominio para crear los registros de recursos DNS que Exchange Server necesita.
-Por ejemplo, si el nombre de dominio de Internet de su compañía es contoso.com y quiere usar el nombre completo (FQDN) de mail.contoso.com para hacer referencia al servidor local que ejecuta Exchange Server, trabaje con su proveedor de nombres de dominio para crear los registros de recursos DNS de la siguiente tabla.
-
-
-
+Integración con smtp:
