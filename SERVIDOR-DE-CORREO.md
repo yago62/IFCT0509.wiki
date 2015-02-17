@@ -1,4 +1,5 @@
 Diferencia entre SMTP y POP, POP3 IMAP:
+
 El protocolo SMTP sería el análogo al cartero o a los servicios de transporte de cartas. El o ella entrega y recoge el correo para transferirlo a otra localización. El protocolo POP3 y el protocolo IMAP serían como el buzón de correos de tu casa o un apartado postal. Es el sitio dónde el correo es enviado y dónde permanece hasta que el receptor está listo para leerlo. El correo saliente también puede ser puesto en el buzón de correo, es decir, los protocolos POP3 e IMAP también se utilizan para almacenar el correo enviado.
 
 SMTP:
@@ -59,3 +60,27 @@ Las carpetas que se hayan creado con IMAP no podrán ser leídas usando POP (la 
 Enlaces:
 ( https://webmail.gandi.net )
 
+
+2. Definir las características principales de los servidores de correo Microsoft Exchange, Exim, Postfix, Qmail y Sendmail:
+
+Exchange es un servidor de comunicación basado en el correo electrónico de colaboración empresarial Microsoft Exchange es un sistema de correo con características de colaboración empresarial, que añade al correo tradicional otras funcionalidades como:
+o Elementos de calendario, contactos, notas o tareas
+o Posibilidad de compartir carpetas, tanto personales como en un espacio común
+(carpetas públicas)
+o Convocatorias de reuniones, con consulta de disponibilidad de asistentes,
+aceptaciones o rechazos, etc.
+o Sincronización con dispositivos móviles como PDAs.
+
+Seguridad:
+Debido a la reciente actividad de los gusanos de correos electrónicos masivos, queremos informarle de unas buenas prácticas de seguridad en Exchange que puede usar para mejorar su seguridad y disponibilidad. Específicamente, queremos darle a conocer algunas buenas prácticas entorno a:
+Configuración de bloqueo de adjuntos en Microsoft Outlook
+Excluir ciertos directorios desde los niveles de archivo de antivirus
+Preparación para una Recuperación de desastres de Microsoft Exchange
+Abrir y Cerrar retransmisiones.
+
+ESET Mail Security para Microsoft Exchange Server bloquea todos los tipos de malware y spam provenientes del correo electrónico. Explora el tráfico del correo electrónico con la mayor precisión del mercado, el menor uso de recursos del sistema y una elevada tasa de exploración – por lo que la ralentización de los sistemas será cosa del pasado.
+
+Rendimiento:
+Al tener uno o más subsistemas con un rendimiento inferior al normal, se alteran las respuestas y el comportamiento de un servidor. Normalmente, esto significa que el servidor deja de responder o que disminuye su rendimiento por debajo de lo que se considera un comportamiento operativo aceptable. Esta disminución del rendimiento pone en peligro el acuerdo de nivel de servicio (SLA), lo que en último lugar significa que la propia organización puede tener problemas.
+Estos temas proporcionan a los administradores de Microsoft® Exchange Server 2003 información acerca de cómo aislar las degradaciones del rendimiento y cómo utilizar con este fin las herramientas y los productos existentes, como la herramienta de Rendimiento, Load Simulator, Exchange Stress and Performance 2003, Monitor de red y Filemon. La información de estos temas también se puede utilizar para garantizar que un servidor no se degrada con el tiempo debido a problemas de hardware o a un mal funcionamiento del mismo.
+Es importante tener en cuenta que no entra dentro del alcance de estos temas el garantizar el buen estado de un servidor, ni diagnosticar o solucionar los problemas experimentados por el usuario. Aunque los problemas de rendimiento del servidor suelen traducirse en una mala experiencia para el usuario (por ejemplo, con respuestas lentas del cliente), esto no siempre es cierto ni se cumple necesariamente. Antes de llegar a la conclusión de que una mala experiencia del usuario es el resultado de un servidor con un rendimiento deficiente, es importante correlacionar los problemas del usuario con las degradaciones observadas en el servidor.
